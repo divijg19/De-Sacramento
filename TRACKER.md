@@ -16,3 +16,6 @@ ran errands for family
 
 ### 31st Oct '26
 family event, errands, festive shopping, travel tiredness
+
+### 26th Dec '26
+travelling home after a day out with friends
