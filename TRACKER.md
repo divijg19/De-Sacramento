@@ -19,3 +19,6 @@ family event, errands, festive shopping, travel tiredness
 
 ### 26th Dec '26
 travelling home after a day out with friends
+
+### 31st Dec '26
+new years trip, away from home
